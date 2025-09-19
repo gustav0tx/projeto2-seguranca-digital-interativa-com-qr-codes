@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Proteção contra Vírus - Terminal Hacker</title>
+  <title>
+    Proteção contra Vírus - Terminal Hacker
+  </title>
   <style>
     * {
       box-sizing: border-box;
@@ -82,6 +84,8 @@
 <body>
   <div class="terminal">
     <h1>Bem-vindo ao Sistema de Defesa</h1>
+    <h2>PROJETO DE SEGURANÇA DA INFORMAÇÃO</h2>
+    <h3>DUPLA: Gustavo Silva e Gustavo Texeira</h3>
     <div id="conteudo" class="conteudo"></div>
     <button onclick="mostrarConteudo()">Iniciar Diagnóstico</button>
     <div id="quiz" class="quiz" style="display: none;"></div>
@@ -159,7 +163,6 @@
         htmlQuiz += `<div id="feedback-${index}" class="feedback"></div></div>`;
       });
 
-      // Botão de ver resultado
       htmlQuiz += `
         <button onclick="verResultado()">Ver Resultado Final</button>
         <div id="mensagem-final" class="feedback" style="margin-top: 20px;"></div>
